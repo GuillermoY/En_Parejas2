@@ -93,6 +93,9 @@
             labyrinth->moveCharacter(heroe, evt.timeSinceLastFrame);
             labyrinth->update(evt.timeSinceLastFrame);
             showCurrentInfo();
+
+            if (heroe->getRemainingLives() <= 0)
+                getRoot()->queueEndRendering();
         }
         else if (actScene == INTRO && sinbadAnimDance != nullptr)
         {
