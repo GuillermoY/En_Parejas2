@@ -1,0 +1,49 @@
+Reservar A=256, B=128, C=512, D=128
+Huecos libres:
+  offset=320 size=1048256
+Huecos libres:
+  offset=480 size=1048096
+Huecos libres:
+  offset=1024 size=1047552
+Huecos libres:
+  offset=1184 size=1047392
+Liberar A y C
+Huecos libres:
+  offset=32 size=256
+  offset=1184 size=1047392
+Huecos libres:
+  offset=32 size=256
+  offset=480 size=512
+  offset=1184 size=1047392
+Reservar 160: debe elegir A y dividirlo
+Huecos libres:
+  offset=224 size=64
+  offset=480 size=512
+  offset=1184 size=1047392
+Reservar 500: debe elegir C sin dividirlo
+Huecos libres:
+  offset=224 size=64
+  offset=1184 size=1047392
+Liberar E, F y B: fusion con ambos vecinos
+Huecos libres:
+  offset=32 size=256
+  offset=1184 size=1047392
+Huecos libres:
+  offset=32 size=256
+  offset=480 size=512
+  offset=1184 size=1047392
+Huecos libres:
+  offset=32 size=960
+  offset=1184 size=1047392
+Liberar D: recuperar toda la region
+Huecos libres:
+  offset=32 size=1048544
+Huecos libres:
+  offset=32 size=1048544
+Huecos libres:
+  offset=32 size=1048544
+Huecos libres:
+  offset=32 size=1048544
+Huecos libres:
+  offset=32 size=1048544
+Pruebas correctas

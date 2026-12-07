@@ -1,0 +1,28 @@
+415:   ./pmap_demo 3
+Address           Kbytes     RSS   Dirty Mode  Mapping
+000055c9eb8f9000       4       4       4 r---- pmap_demo
+000055c9eb8fa000       4       4       4 r-x-- pmap_demo
+000055c9eb8fb000       4       4       4 r---- pmap_demo
+000055c9eb8fc000       4       4       4 r---- pmap_demo
+000055c9eb8fd000       4       4       4 rw--- pmap_demo
+000055c9f515c000     132       8       8 rw---   [ anon ]
+00007fedf4416000    1036     912     912 rw---   [ anon ]
+00007fedf4519000     160     144       0 r---- libc.so.6
+00007fedf4541000    1420     216       0 r-x-- libc.so.6
+00007fedf46a4000     344      16       0 r---- libc.so.6
+00007fedf46fa000      16      16      16 r---- libc.so.6
+00007fedf46fe000       8       8       8 rw--- libc.so.6
+00007fedf4700000      52      20      20 rw---   [ anon ]
+00007fedf471e000       8       8       8 rw---   [ anon ]
+00007fedf4720000      16       0       0 r----   [ anon ]
+00007fedf4724000       8       0       0 r----   [ anon ]
+00007fedf4726000       8       4       0 r-x--   [ anon ]
+00007fedf4728000       4       4       0 r---- ld-linux-x86-64.so.2
+00007fedf4729000     160     144       0 r-x-- ld-linux-x86-64.so.2
+00007fedf4751000      44      20       0 r---- ld-linux-x86-64.so.2
+00007fedf475c000       8       8       8 r---- ld-linux-x86-64.so.2
+00007fedf475e000       4       4       4 rw--- ld-linux-x86-64.so.2
+00007fedf475f000       4       4       4 rw---   [ anon ]
+00007ffff7e2e000     136      16      16 rw---   [ stack ]
+---------------- ------- ------- ------- 
+total kB            3588    1572    1024
